@@ -1278,7 +1278,7 @@ async function handleApi(request, response, url, body) {
 }
 
 function serveFrontend(request, response, pathname) {
-  const distFolder = path.join(ROOT, "frontend", "dist");
+  const distFolder = path.join(ROOT, "Frontend", "dist");
   const relativePath =
     pathname === "/"
       ? "index.html"
