@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#faf8ff" />
+    <link rel="icon" type="image/png" href="/workspot-logo.png" />
+    <link rel="stylesheet" href="/admin.css" />
+    <title>WorkSpot Admin Console</title>
+  </head>
+  <body>
+    <header class="admin-topbar">
+      <a class="admin-brand" href="/" aria-label="WorkSpot home"><img src="/workspot-logo.png" alt="WorkSpot" /><strong>WorkSpot</strong></a>
+      <span class="console-label">ADMIN CONSOLE</span>
+      <nav class="admin-topnav" aria-label="Admin navigation"><a class="active" href="#authentication">Authentication</a><a href="#dashboard">Dashboard</a><a href="#accounts">Customer Accounts</a><a href="/">Back to WorkSpot</a></nav>
+    </header>
+    <main id="app" class="admin-main" aria-live="polite"></main>
+    <footer class="admin-footer">
+      <span>WorkSpot Admin Guard</span>
+      <span>Restricted Administrator Area · Secure Account Management</span>
+    </footer>
+    <script src="/admin.js" defer></script>
+  </body>
+</html>
