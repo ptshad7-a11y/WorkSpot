@@ -1,0 +1,15 @@
+[Unit]
+Description=WorkSpot Node.js application
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/workspot/app/Backend
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node --env-file=.env server.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
